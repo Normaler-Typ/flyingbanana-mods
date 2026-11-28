@@ -1,0 +1,9 @@
+{
+  "id": "test_musik",
+  "type": "music",
+  "name": "Test Track 1",
+  "author": "Test",
+  "version": "1",
+  "where": "menu",
+  "songs": ["melodie.wav"]
+}
